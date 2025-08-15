@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Discovery App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Liên kết đến file CSS riêng -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header với nút chuyển đổi chế độ Sáng/Tối -->
+        <header class="header">
+            <h1><a href="#">Movie App</a></h1>
+            <label class="theme-switch">
+                <input type="checkbox" id="theme-toggle">
+                <span class="slider"></span>
+            </label>
+        </header>
+
+        <!-- Bố cục chính với Sidebar và Main Content -->
+        <main class="main-layout">
+            <!-- Sidebar: Thanh bên chứa bộ lọc và tìm kiếm -->
+            <aside class="sidebar">
+                <h2>Bộ lọc phim</h2>
+                
+                <div class="filter-group">
+                    <h3>Tìm kiếm theo tên</h3>
+                    <input type="text" id="search-input" placeholder="Nhập tên phim...">
+                </div>
+
+                <div class="filter-group">
+                    <h3>Thể loại</h3>
+                    <div id="genres-container">
+                        <!-- Checkbox thể loại sẽ được thêm tự động bằng JS -->
+                    </div>
+                </div>
+            </aside>
+            
+            <!-- Main Content: Khu vực hiển thị danh sách phim -->
+            <section class="main-content" id="movie-list">
+                <!-- KHÔNG cần các thẻ phim mẫu, chúng sẽ được tạo tự động bởi JavaScript -->
+                <h2 id="no-results" style="display: none;">Không tìm thấy phim nào.</h2>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal chi tiết phim -->
+    <div class="modal-overlay" id="movie-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close-btn">&times;</button>
+            <div class="modal-body">
+                <!-- Nội dung chi tiết phim sẽ được tạo bằng JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Liên kết đến file JavaScript đã được sửa đúng tên -->
+    <script src="java.js"></script>
+</body>
+</html>
